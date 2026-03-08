@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的世界风格图片转换器</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>我的世界风格图片转换器</h1>
+        <div class="upload-area" id="uploadArea">
+            <p>拖放图片到这里，或点击选择文件</p>
+            <input type="file" id="fileInput" accept="image/jpeg, image/png, image/bmp" hidden>
+        </div>
+        <div class="controls">
+            <label for="pixelSize">像素化程度:</label>
+            <input type="range" id="pixelSize" min="5" max="50" value="20">
+            <button id="convertBtn" disabled>转换图片</button>
+        </div>
+        <div class="preview-area">
+            <div class="image-container">
+                <h2>原始图片</h2>
+                <canvas id="originalCanvas"></canvas>
+            </div>
+            <div class="image-container">
+                <h2>“我的世界”风格图片</h2>
+                <canvas id="resultCanvas"></canvas>
+            </div>
+        </div>
+        <div class="download-area">
+            <button id="downloadBtn" disabled>下载图片</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
